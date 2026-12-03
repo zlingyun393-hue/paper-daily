@@ -1,6 +1,6 @@
 {
-  "generated_at": "Wed, 02 Dec 2026 17:19:41 +0000",
-  "generated_at_iso": "2026-12-02T17:19:41.138320+00:00",
+  "generated_at": "Thu, 03 Dec 2026 21:24:47 +0000",
+  "generated_at_iso": "2026-12-03T21:24:47.530449+00:00",
   "config_source": "issue",
   "topics": [
     {
@@ -267,20 +267,21 @@
     "llm_enabled": false,
     "llm_concurrency": 2,
     "recent_history_days": 45,
-    "successful_fetches": 1,
-    "failed_fetches": 0,
+    "successful_fetches": 0,
+    "failed_fetches": 1,
     "retained_paper_count": 3,
     "retained_recent_low_count": 1,
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 800,
     "max_data_bytes": 8388608,
-    "data_bytes": 14798,
+    "data_bytes": 14846,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
       "medium": 0,
       "low": 0,
       "unknown": 0
-    }
+    },
+    "last_error": "All arXiv requests failed."
   }
 }
