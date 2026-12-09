@@ -1,6 +1,6 @@
 {
-  "generated_at": "Tue, 08 Dec 2026 07:28:51 +0000",
-  "generated_at_iso": "2026-12-08T07:28:51.855094+00:00",
+  "generated_at": "Wed, 09 Dec 2026 06:32:13 +0000",
+  "generated_at_iso": "2026-12-09T06:32:13.031976+00:00",
   "config_source": "issue",
   "topics": [
     {
@@ -255,14 +255,73 @@
       "first_seen_at": "2026-11-18T03:30:29.556424+00:00",
       "last_seen_at": "2026-11-18T03:30:29.556424+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.13346v1",
+      "source": "arXiv",
+      "title": "Sensitivity of Expression-Derived Domains to Analysis Choices in Three Visium Sections",
+      "authors": [
+        "Sparsh Roy",
+        "Kevin Zhou",
+        "Adharv Pemmasani",
+        "Arhaan Shah",
+        "Samuel Girmachew",
+        "William Langille",
+        "Aarush Verma",
+        "Ishant Ghimiray",
+        "Fayzan Khan"
+      ],
+      "summary": "Spatial transcriptomics analyses involve many reasonable choices, from normalization to clustering resolution, and a study usually reports one. We ran a curated set of 30 pipelines on three public Visium sections (two mouse-brain, one breast-cancer) and all 864 combinations of our listed options on two of them, and measured how much the results agree. On the mouse-brain H&E section, the number of expression-derived domains ranged from 8 to 23 across curated pipelines (mean pairwise ARI 0.68); in the factorial, mean pairwise ARI was 0.63 in brain and 0.51 in tumor. In a main-effects ANOVA on the factorial, clustering resolution had the largest share of variance in domain count (81% in brain, 63% in tumor), followed by the neighbor-graph size. These are descriptive results for three sections; our per-spot agreement score depends on a reference pipeline, our tests ignore spatial dependence, and we report the consensus estimator and single-pipeline predictor as exploratory. Code and configuration are public.",
+      "published": "2026-12-08T15:12:09Z",
+      "updated": "2026-12-08T15:12:09Z",
+      "paper_url": "http://arxiv.org/abs/2612.13346v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13346v1",
+      "categories": [
+        "q-bio.GN",
+        "stat.AP"
+      ],
+      "seed_topic": "algae_space_multiomics",
+      "matches": [
+        {
+          "topic_id": "algae_space_multiomics",
+          "topic_name": "Microalgae Space Multiomics",
+          "score": 0.21,
+          "level": "low",
+          "reason": "关键词命中：transcriptomics；arXiv 分类重合：q-bio.GN",
+          "keyword_hits": [
+            "transcriptomics"
+          ]
+        }
+      ],
+      "best_match": {
+        "topic_id": "algae_space_multiomics",
+        "topic_name": "Microalgae Space Multiomics",
+        "score": 0.21,
+        "level": "low",
+        "reason": "关键词命中：transcriptomics；arXiv 分类重合：q-bio.GN",
+        "keyword_hits": [
+          "transcriptomics"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Spatial transcriptomics analyses involve many reasonable choices, from normalization to clustering resolution, and a study usually reports one.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：transcriptomics；arXiv 分类重合：q-bio.GN"
+      },
+      "first_seen_at": "2026-12-09T06:32:13.031976+00:00",
+      "last_seen_at": "2026-12-09T06:32:13.031976+00:00",
+      "retained_from_previous_run": false
     }
   ],
   "stats": {
-    "paper_count": 3,
-    "new_paper_count": 0,
+    "paper_count": 4,
+    "new_paper_count": 1,
     "days": 1,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-12-07T03:11:09.989700+00:00",
+    "collection_cutoff_iso": "2026-12-08T07:28:51.855094+00:00",
     "max_per_topic": 25,
     "llm_enabled": false,
     "llm_concurrency": 2,
@@ -274,7 +333,7 @@
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 800,
     "max_data_bytes": 8388608,
-    "data_bytes": 14798,
+    "data_bytes": 18076,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
